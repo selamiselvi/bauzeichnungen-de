@@ -1,0 +1,84 @@
+{
+  "id": "minimal-de",
+  "version": "1.0.0",
+  "status": "anpassbares Büroprofil, Gesamtprofil noch nicht unabhängig abgenommen",
+  "basis": "eigene Profilwahl aus praktischen Entwurfsversuchen; keine universelle DIN-Vorgabe",
+  "scope": "reduzierte Entwurfsgrundrisse, primär 1:50; Details und Empfängerprofile gesondert wählen",
+  "model": {
+    "unit": "mm",
+    "scale": 1
+  },
+  "paper": {
+    "length_unit": "mm",
+    "fit_to_page": false,
+    "format": "nach Zeichnungsumfang",
+    "title_block": "kompakt unten; Empfängerfelder berücksichtigen"
+  },
+  "roles": {
+    "cut": {
+      "lineweight_mm": 0.5,
+      "color": "#000000"
+    },
+    "visible": {
+      "lineweight_mm": 0.25,
+      "color": "#000000"
+    },
+    "secondary": {
+      "lineweight_mm": 0.18,
+      "color": "#555555"
+    },
+    "dimension": {
+      "lineweight_mm": 0.13,
+      "color": "#000000"
+    },
+    "leader": {
+      "lineweight_mm": 0.13,
+      "color": "#000000"
+    },
+    "hatch": {
+      "lineweight_mm": 0.13,
+      "color": "#000000"
+    },
+    "door_leaf": {
+      "lineweight_mm": 0.13,
+      "color": "#555555"
+    },
+    "door_swing": {
+      "lineweight_mm": 0.09,
+      "color": "#999999"
+    },
+    "context": {
+      "lineweight_mm": 0.13,
+      "color": "#999999"
+    }
+  },
+  "draft_plan_cut_walls": {
+    "fill": "#000000",
+    "material_independent": true,
+    "internal_layer_lines": false
+  },
+  "text": {
+    "font_family": "Arial",
+    "fallback": "verfügbaren Ersatz bewusst wählen und dokumentieren",
+    "small_capital_height_mm": 2.5,
+    "room_capital_height_mm": 3.5,
+    "note_clearance_mm": 1.0
+  },
+  "dimensions": {
+    "unit_format": "pro Blatt/Ansicht ausdrücklich festlegen",
+    "terminator": "slash",
+    "text_capital_height_mm": 2.5,
+    "text_gap_mm": 1.0,
+    "first_chain_offset_mm": 10.0,
+    "chain_spacing_mm": 7.0,
+    "offset_policy": "Startwerte; bei Kollision/Lesbarkeit anpassen",
+    "values": "Modellwerte; gekennzeichnete Quelltranskription nur mit Register"
+  },
+  "level_marks": {
+    "basis": "im Entwicklungstest verwendete Bürovariante; kein vollständiger Normzeichensatz",
+    "raw": "filled",
+    "finished": "open",
+    "anchor": "Spitze auf Bezugsfläche"
+  },
+  "validation": "PDF bei tatsächlichem Druckmaßstab prüfen; insbesondere 0.09-mm-Türbogen bei Bedarf verstärken"
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Bauplanstandard DE"
+  short_description: "Architekturpläne erstellen und gezielt prüfen"
+  default_prompt: "Nutze $bauzeichnungen-de, um diesen Architekturplan mit passender Darstellung, sauberer CAD-Struktur und gezielter Ausgabeprüfung zu bearbeiten."
+policy:
+  allow_implicit_invocation: true
