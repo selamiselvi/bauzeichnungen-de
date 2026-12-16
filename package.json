@@ -1,6 +1,6 @@
 {
   "name": "bauzeichnungen-de",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "runtime": [
     "SKILL.md",
     "agents/openai.yaml",
@@ -16,6 +16,7 @@
     "references/quellen.md",
     "references/recht-koordination.md",
     "references/treppen.md",
+    "references/visualisierung.md",
     "scripts/cadcraft_probe.py",
     "scripts/cadcraft_layout_probe.py",
     "scripts/check_cadcraft_probe.py",

@@ -1,6 +1,6 @@
 # Bauplanstandard DE
 
-Portabler Architektur-Skill **`bauzeichnungen-de`**, Version **0.1.0**. Kurzer Einstieg mit bedarfsabhängigen Referenzen für Planung, Digitalisierung, Darstellung, CAD-Weiterbearbeitung und Ausgabeprüfung. CADCraft-MCP ist der erste getestete Adapter; BIM bleibt ein methodisches Modul ohne abgenommene Integration.
+Portabler Architektur-Skill **`bauzeichnungen-de`**, Version **0.2.0**. Kurzer Einstieg mit bedarfsabhängigen Referenzen für Planung, Digitalisierung, Darstellung, CAD-Weiterbearbeitung, Ausgabeprüfung und Visualisierung. CADCraft-MCP ist der erste getestete Adapter. Neu in 0.2.0: der Weg vom Planstand zum Bild (Blender-Grundmodell, Bild-zu-Bild, Materialschnitt), an einem Projekt erprobt. BIM bleibt ein methodisches Modul ohne abgenommene Integration.
 
 ## Verwenden
 
