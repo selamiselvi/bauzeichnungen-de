@@ -1,8 +1,8 @@
 ---
 name: bauzeichnungen-de
-description: Architekturpläne entwickeln, digitalisieren und fachlich sowie zeichnerisch prüfen, mit deutschen Darstellungsstandards, anpassbarem Büroprofil und CADCraft-MCP. Für Skizzen, Grundrisse, Schnitte, Ansichten, Details und Planänderungen; außerdem gezielte Produkt-, Rechts- und BIM-Recherche im Planungszusammenhang.
+description: Architekturpläne entwickeln, digitalisieren und fachlich sowie zeichnerisch prüfen, mit deutschen Darstellungsstandards, anpassbarem Büroprofil und CADCraft-MCP. Für Skizzen, Grundrisse, Schnitte, Ansichten, Details und Planänderungen; Visualisierungen aus dem Planstand (3D-Grundmodell, Bild-zu-Bild); außerdem gezielte Produkt-, Rechts- und BIM-Recherche im Planungszusammenhang.
 metadata:
-  version: 0.1.0
+  version: 0.2.0
 ---
 
 # Bauplanstandard DE
@@ -23,7 +23,8 @@ Lade die passenden Referenzen **vor** der zugehörigen Arbeit, nicht sämtliche 
 | Treppe zeichnen, ändern oder überprüfen | **[Treppenprüfung](references/treppen.md)** zusätzlich; auch bei reinem Nachzeichnen |
 | Anschluss, Bauteilsystem, Produktwahl | [Konstruktion und Produkte](references/konstruktion.md) |
 | Genehmigung, Nutzungsänderung, LV/Fachplanung | [Recht und Koordination](references/recht-koordination.md) |
-| BIM oder Bild aus Modell | [BIM und Visualisierung](references/bim-visualisierung.md) |
+| Rendering, Schaubild, Materialschnitt | **[Visualisierung](references/visualisierung.md)**; ohne Ansage Blender-Grundmodell, dann Bild-zu-Bild |
+| BIM | [BIM](references/bim-visualisierung.md) |
 | DWG/DXF erstellen oder übergeben | **[CAD-Dateistruktur](references/cad-dateistruktur.md)**; menschliche Weiterbearbeitung prüfen |
 | CAD ausführen | **[CADCraft-Adapter](references/cadcraft.md)**; standardmäßig MCP nutzen |
 
