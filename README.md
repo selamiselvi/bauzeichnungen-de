@@ -1,17 +1,45 @@
 # Bauplanstandard DE
 
-Portabler Architektur-Skill **`bauzeichnungen-de`**, Version **0.2.0**. Kurzer Einstieg mit bedarfsabhängigen Referenzen für Planung, Digitalisierung, Darstellung, CAD-Weiterbearbeitung, Ausgabeprüfung und Visualisierung. CADCraft-MCP ist der erste getestete Adapter. Neu in 0.2.0: der Weg vom Planstand zum Bild (Blender-Grundmodell, Bild-zu-Bild, Materialschnitt), an einem Projekt erprobt. BIM bleibt ein methodisches Modul ohne abgenommene Integration.
+**[Skill herunterladen](https://github.com/selamiselvi/bauzeichnungen-de/releases/latest/download/bauzeichnungen-de.zip)** · [Lizenz](LICENSE) · [Quellen](references/quellen.md)
 
-## Verwenden
+Mit `bauzeichnungen-de` kannst du einem KI-Agenten eine Skizze, einen alten Papierplan oder eine CAD-Datei geben und mit ihm an der Zeichnung weiterarbeiten. Der Skill ist auf deutsche Zeichnungskonventionen ausgerichtet. Er gibt dem Agenten auch vor, wie er das Ergebnis am Original und am exportierten Plan prüfen soll.
 
-[`SKILL.md`](SKILL.md) ist der Einstieg. In einem unterstützenden Agenten beispielsweise: „Nutze $bauzeichnungen-de, um diesen Grundriss zu digitalisieren.“ Ein vorhandenes Büroprofil hat Vorrang; das mitgelieferte Minimalprofil ist anpassbar.
+## Ausprobieren
 
-Für Codex den Paketordner unter dem Namen `bauzeichnungen-de` im lokalen Skills-Verzeichnis installieren; nach einer neuen Installation gegebenenfalls eine neue Sitzung starten. Andere Agenten benötigen Unterstützung für das Agent-Skills-Format und passende CAD-/Dateiwerkzeuge. Absolute Installationspfade, Schlüssel und Kundendaten gehören nicht ins Paket.
+> Zeichne diesen Papierplan als bearbeitbare DXF nach. Ich brauche den Grundriss zusätzlich als PDF im Maßstab 1:50. Kennzeichne alle Maße, die du nur aus dem Scan ableiten kannst.
 
-## Paket und Entwicklung
+Weitere Beispiele
 
-`package.json` legt die Laufzeitdateien explizit fest. `scripts/package_skill.py --output /pfad/bauzeichnungen-de.zip` prüft lokale Verweise und erstellt ein portables Archiv. Forschung, Verdichtung und private Testzeichnungen werden nicht mitgepackt. Die Quellarbeit bleibt lokal erhalten; [`references/quellen.md`](references/quellen.md) enthält ausgewählte Fundstellen und Zugriffsgrenzen.
+- „Entwickle zwei Varianten für die Wohnküche. Die tragenden Wände bleiben stehen.“
+- „Zeichne den Schnitt durch das Treppenhaus und gleiche die Podeste mit den Fensterhöhen ab.“
+- „Erstelle aus diesem Planstand ein einfaches 3D-Modell und zeige mir zwei Perspektiven.“
 
-Eigene technische CADCraft-Proben sind in [`references/cadcraft.md`](references/cadcraft.md) beschrieben. Sie beweisen weder vollständige Normkonformität noch bauliche Ausführungsreife. Die nächste fachliche Erprobung erfolgt an realistischen Aufgaben und Änderungen, einschließlich menschlicher Beurteilung.
+## Installation
 
-Diese erste Version ist ein Pilot. Historische Normstatusangaben sind bei konkreter Anwendung zu prüfen; vollständige Material-/Sonderzeichenbibliotheken und fremde CAD-Programme sind nicht pauschal abgenommen. Das Paket enthält keine fremden Normvolltexte, Planvorlagen oder Schriftdateien.
+1. Lade unter [Releases](https://github.com/selamiselvi/bauzeichnungen-de/releases) das Paket `bauzeichnungen-de.zip` herunter und entpacke es. Im Ordner `bauzeichnungen-de` liegt die Datei [SKILL.md](SKILL.md) direkt neben den Unterordnern.
+2. Lege den **ganzen Ordner** im Skills-Verzeichnis deines Agenten ab. Für [Codex](https://developers.openai.com/codex/skills/) ist das im Benutzerverzeichnis `.agents/skills/bauzeichnungen-de/`. Für andere Agenten mit Unterstützung für [Agent Skills](https://agentskills.io/specification) gilt deren jeweiliger Installationspfad.
+3. Öffne eine Arbeitskopie im Agenten und starte zum Beispiel mit „Nutze den Skill bauzeichnungen-de und prüfe, ob du meinen Grundriss öffnen, bearbeiten und als PDF ausgeben kannst.“ Falls der Skill noch fehlt, starte eine neue Sitzung.
+
+Der Skill ist kostenlos. Für das Zeichnen braucht dein Agent Zugriff auf die Projektdateien und ein geeignetes CAD-Werkzeug. Erprobt ist [CADCraft über MCP](references/cadcraft.md). Ein KI-Abo allein richtet diese Verbindung nicht ein. Je nach Aufgabe können weitere Programme oder kostenpflichtige Dienste nötig sein.
+
+## Einsatz im Büro
+
+Ein vorhandener Bürostandard hat Vorrang. Als Ausgangspunkt kannst du das [mitgelieferte Profil](assets/profiles/minimal-de-v1.json) anpassen. Für die Übergabe gibt es eigene Prüfschritte zur [CAD-Dateistruktur](references/cad-dateistruktur.md), zur [Digitalisierung](references/digitalisierung.md) und zur [Ausgabe](references/pruefung.md).
+
+Arbeite mit freigegebenen Kopien. Prüfe vor einer Übermittlung an externe Dienste die Freigabe der Unterlagen. Veröffentliche in Issues keine Kundenpläne, Adressen oder Zugangsdaten.
+
+**Stand 0.2.1 · Pilotversion.** Übertragene Pläne ersetzen kein Aufmaß. Prüfe Maße, Annahmen, Ausführbarkeit und die für dein Projekt geltenden Vorschriften fachlich. Der Skill garantiert weder Normkonformität noch eine Freigabe zur Bauausführung. Der [Visualisierungsablauf](references/visualisierung.md) wurde an einem Projekt erprobt. [BIM](references/bim-visualisierung.md) ist bisher eine methodische Anleitung.
+
+## Paket selbst erstellen
+
+Mit Python ab 3.9 im Repository ausführen. Für die ZIP-Datei einen freien Dateinamen wählen.
+
+```sh
+python3 scripts/package_skill.py --output bauzeichnungen-de.zip
+```
+
+Der [Paketprüfer](scripts/package_skill.py) prüft lokale Verweise und übernimmt die in [package.json](package.json) aufgeführten Dateien. Die optionalen CAD-Proben sind [hier beschrieben](references/cadcraft.md).
+
+## Lizenz
+
+Die [MIT-Lizenz](LICENSE) erlaubt auch kommerzielle Nutzung, Anpassung und Weitergabe. Bei Weitergabe des Skills oder wesentlicher Teile müssen der Urheberrechtsvermerk und der Lizenztext erhalten bleiben. Für verlinkte Normen, externe Programme, Produkte und Planunterlagen gelten deren eigene Bedingungen.

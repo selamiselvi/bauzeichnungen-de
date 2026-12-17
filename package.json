@@ -1,8 +1,10 @@
 {
   "name": "bauzeichnungen-de",
-  "version": "0.2.0",
+  "version": "0.2.1",
+  "license": "MIT",
   "runtime": [
     "SKILL.md",
+    "LICENSE",
     "agents/openai.yaml",
     "assets/profiles/minimal-de-v1.json",
     "references/bim-visualisierung.md",
