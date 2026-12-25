@@ -1,7 +1,7 @@
 {
   "name": "bauzeichnungen-de",
-  "version": "0.2.1",
-  "license": "MIT",
+  "version": "0.3.0",
+  "license": "SEE LICENSE IN LICENSE",
   "runtime": [
     "SKILL.md",
     "LICENSE",

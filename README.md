@@ -28,7 +28,7 @@ Ein vorhandener Bürostandard hat Vorrang. Als Ausgangspunkt kannst du das [mitg
 
 Arbeite mit freigegebenen Kopien. Prüfe vor einer Übermittlung an externe Dienste die Freigabe der Unterlagen. Veröffentliche in Issues keine Kundenpläne, Adressen oder Zugangsdaten.
 
-**Stand 0.2.1 · Pilotversion.** Übertragene Pläne ersetzen kein Aufmaß. Prüfe Maße, Annahmen, Ausführbarkeit und die für dein Projekt geltenden Vorschriften fachlich. Der Skill garantiert weder Normkonformität noch eine Freigabe zur Bauausführung. Der [Visualisierungsablauf](references/visualisierung.md) wurde an einem Projekt erprobt. [BIM](references/bim-visualisierung.md) ist bisher eine methodische Anleitung.
+**Stand 0.3.0 · Pilotversion.** Übertragene Pläne ersetzen kein Aufmaß. Prüfe Maße, Annahmen, Ausführbarkeit und die für dein Projekt geltenden Vorschriften fachlich. Der Skill garantiert weder Normkonformität noch eine Freigabe zur Bauausführung. Der [Visualisierungsablauf](references/visualisierung.md) wurde an einem Projekt erprobt. [BIM](references/bim-visualisierung.md) ist bisher eine methodische Anleitung.
 
 ## Paket selbst erstellen
 
@@ -42,4 +42,8 @@ Der [Paketprüfer](scripts/package_skill.py) prüft lokale Verweise und übernim
 
 ## Lizenz
 
-Die [MIT-Lizenz](LICENSE) erlaubt auch kommerzielle Nutzung, Anpassung und Weitergabe. Bei Weitergabe des Skills oder wesentlicher Teile müssen der Urheberrechtsvermerk und der Lizenztext erhalten bleiben. Für verlinkte Normen, externe Programme, Produkte und Planunterlagen gelten deren eigene Bedingungen.
+**Du darfst mit dem Skill Geld verdienen. Der Skill selbst bleibt kostenlos.**
+
+Du kannst ihn privat, im Studium oder im Büro einsetzen und für deine Pläne, Modelle und Visualisierungen ein Honorar verlangen. Eigene Anpassungen an deinen Bürostandard dürfen intern bleiben.
+
+Du darfst den Skill kopieren, ändern und kostenlos weitergeben. Gib die [Lizenz](LICENSE) und den Urheberrechtsvermerk mit, kennzeichne Änderungen und behalte bei der Weitergabe dieselben Bedingungen bei. Auch eine umbenannte oder erweiterte Fassung darfst du weder verkaufen noch hinter eine Bezahlschranke stellen.
