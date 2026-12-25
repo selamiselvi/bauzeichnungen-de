@@ -1,9 +1,9 @@
 ---
 name: bauzeichnungen-de
 description: Architekturpläne entwickeln, digitalisieren und fachlich sowie zeichnerisch prüfen, mit deutschen Darstellungsstandards, anpassbarem Büroprofil und CADCraft-MCP. Für Skizzen, Grundrisse, Schnitte, Ansichten, Details und Planänderungen; Visualisierungen aus dem Planstand (3D-Grundmodell, Bild-zu-Bild); außerdem gezielte Produkt-, Rechts- und BIM-Recherche im Planungszusammenhang.
-license: Nutzungslizenz bauzeichnungen-de 1.0 (siehe LICENSE)
+license: Nutzungslizenz für bauzeichnungen-de 1.1 (siehe LICENSE)
 metadata:
-  version: 0.3.0
+  version: 0.3.1
 ---
 
 # Bauplanstandard DE

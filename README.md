@@ -28,7 +28,7 @@ Ein vorhandener Bürostandard hat Vorrang. Als Ausgangspunkt kannst du das [mitg
 
 Arbeite mit freigegebenen Kopien. Prüfe vor einer Übermittlung an externe Dienste die Freigabe der Unterlagen. Veröffentliche in Issues keine Kundenpläne, Adressen oder Zugangsdaten.
 
-**Stand 0.3.0 · Pilotversion.** Übertragene Pläne ersetzen kein Aufmaß. Prüfe Maße, Annahmen, Ausführbarkeit und die für dein Projekt geltenden Vorschriften fachlich. Der Skill garantiert weder Normkonformität noch eine Freigabe zur Bauausführung. Der [Visualisierungsablauf](references/visualisierung.md) wurde an einem Projekt erprobt. [BIM](references/bim-visualisierung.md) ist bisher eine methodische Anleitung.
+**Stand 0.3.1 · Pilotversion.** Übertragene Pläne ersetzen kein Aufmaß. Prüfe Maße, Annahmen, Ausführbarkeit und die für dein Projekt geltenden Vorschriften fachlich. Der Skill garantiert weder Normkonformität noch eine Freigabe zur Bauausführung. Der [Visualisierungsablauf](references/visualisierung.md) wurde an einem Projekt erprobt. [BIM](references/bim-visualisierung.md) ist bisher eine methodische Anleitung.
 
 ## Paket selbst erstellen
 
@@ -42,8 +42,15 @@ Der [Paketprüfer](scripts/package_skill.py) prüft lokale Verweise und übernim
 
 ## Lizenz
 
-**Du darfst mit dem Skill Geld verdienen. Der Skill selbst bleibt kostenlos.**
+**Bezahlte Projektarbeit ist erlaubt. Der Skill selbst bleibt kostenlos.**
 
-Du kannst ihn privat, im Studium oder im Büro einsetzen und für deine Pläne, Modelle und Visualisierungen ein Honorar verlangen. Eigene Anpassungen an deinen Bürostandard dürfen intern bleiben.
+| Beispiel | Erlaubt? |
+|---|---|
+| Mit einem eigenen KI-Abo Pläne für Kunden erstellen und abrechnen | Ja |
+| Den Skill an den Bürostandard anpassen und die Änderungen intern behalten | Ja |
+| Als Büro eine angepasste Version kostenlos auf GitHub teilen | Ja, unter denselben Bedingungen |
+| Eine Schulung abrechnen, wenn der Skill unabhängig davon kostenlos zugänglich ist | Ja |
+| Eine Kopie oder eine erweiterte Version verkaufen | Nein |
+| Den Skill nur zahlenden Abonnenten als Funktion freischalten | Nein |
 
-Du darfst den Skill kopieren, ändern und kostenlos weitergeben. Gib die [Lizenz](LICENSE) und den Urheberrechtsvermerk mit, kennzeichne Änderungen und behalte bei der Weitergabe dieselben Bedingungen bei. Auch eine umbenannte oder erweiterte Fassung darfst du weder verkaufen noch hinter eine Bezahlschranke stellen.
+Bei der Weitergabe des Skills legst du die Lizenz und den Urheberrechtsvermerk bei und kennzeichnest Änderungen. Deine Pläne brauchen keinen Lizenzhinweis. Maßgeblich ist die [Nutzungslizenz für bauzeichnungen-de, Fassung 1.1](LICENSE). Sie ist eine eigene Lizenz mit öffentlich einsehbarem Quelltext (Source Available).
